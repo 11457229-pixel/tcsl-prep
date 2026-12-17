@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>華語備課整合系統｜L2 Chinese Lesson Prep Hub</title>
+  <style>
+    :root {
+      --bg: #f7f5f0;
+      --surface: #ffffff;
+      --text: #1f2421;
+      --muted: #5c6660;
+      --accent: #9e2a2b;
+      --accent-soft: #fdf2f2;
+      --border: #e3dfd7;
+      --tag-bg: #eef2ef;
+      --tag-text: #2d4739;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 2.5rem 1.25rem 2rem;
+    }
+    .container { max-width: 1040px; margin: 0 auto; }
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.85rem;
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 0.75rem;
+    }
+    h1 { margin: 0 0 0.5rem; font-size: clamp(1.6rem, 3vw, 2.25rem); }
+    .subtitle { margin: 0; color: var(--muted); max-width: 720px; font-size: 1rem; }
+    main { padding: 2rem 1.25rem 3.5rem; }
+    .section-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+      margin: 2rem 0 1rem;
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 0.5rem;
+    }
+    .section-header h2 { margin: 0; font-size: 1.25rem; }
+    .section-header span { color: var(--muted); font-size: 0.9rem; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 1.1rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0.6rem;
+    }
+    .num { font-size: 0.8rem; font-weight: 700; color: var(--accent); }
+    .pill {
+      font-size: 0.75rem;
+      background: var(--tag-bg);
+      color: var(--tag-text);
+      padding: 0.15rem 0.55rem;
+      border-radius: 999px;
+      font-weight: 500;
+    }
+    .card h3 { margin: 0 0 0.45rem; font-size: 1.08rem; }
+    .card p { margin: 0 0 1.1rem; color: var(--muted); font-size: 0.92rem; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      background: var(--text);
+      color: #ffffff;
+      padding: 0.55rem 0.9rem;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+    .btn:hover { background: var(--accent); }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      padding: 1.5rem 1rem 2.5rem;
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="badge">L2 華語教學備課入口</div>
+      <h1>華語備課整合工具箱</h1>
+      <p class="subtitle">
+        整合課堂生詞、語法、視覺表徵、詞彙等級比對、資訊差工作單與自創教學輔助工具，協助教師快速完成備課與課堂活動設計。
+      </p>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="section-header">
+      <h2>一、基礎必備工具（5 項）</h2>
+      <span>課堂教學核心內容</span>
+    </div>
+
+    <div class="grid">
+      <article class="card">
+        <div>
+          <div class="card-top"><span class="num">TOOL 01</span><span class="pill">HTML 工具</span></div>
+          <h3>生詞簡報製作提示詞產生器</h3>
+          <p>依目標詞彙與學習者程度，自動生成結構化簡報提示詞，涵蓋詞義、例句與課堂操練。</p>
+        </div>
+        <a class="btn" href="#" target="_blank" rel="noopener noreferrer">開啟工具</a>
+      </article>
+
+      <article class="card">
+        <div>
+          <div class="card-top"><span class="num">TOOL 02</span><span class="pill">HTML 工具</span></div>
+          <h3>語法點簡報製作提示詞產生器</h3>
+          <p>針對句型結構、語用條件與常見偏誤，產出適合教學演示與練習的簡報生成提示詞。</p>
+        </div>
+        <a class="btn" href="#" target="_blank" rel="noopener noreferrer">開啟工具</a>
+      </article>
+
+      <article class="card">
+        <div>
+          <div class="card-top"><span class="num">TOOL 03</span><span class="pill">HTML / Streamlit</span></div>
+          <h3>生詞示意表徵圖／影片產生器</h3>
+          <p>將抽象或具體生詞轉化為視覺提示指令或圖像／短影音素材，支援直觀語意建立。</p>
+        </div>
+        <a class="btn" href="#" target="_blank" rel="noopener noreferrer">開啟工具</a>
+      </article>
+
+      <article class="card">
+        <div>
+          <div class="card-top"><span class="num">TOOL 04</span><span class="pill">HTML / Streamlit</span></div>
+          <h3>教材比對資料庫（等級比對）</h3>
+          <p>比對文本詞彙與語言等級標準（如國教院等級參考），快速檢視難度分布與超綱詞彙。</p>
+        </div>
+        <a class="btn" href="#" target="_blank" rel="noopener noreferrer">開啟工具</a>
+      </article>
+
+      <article class="card">
+        <div>
+          <div class="card-top"><span class="num">TOOL 05</span><span class="pill">HTML / Streamlit</span></div>
+          <h3>Information Gap 工作單產生器</h3>
+          <p>依據課文主題或生詞語法，生成雙人互補資訊差任務工作單，提升口語互動與溝通動機。</p>
+        </div>
+        <a class="btn" href="#" target="_blank" rel="noopener noreferrer">開啟工具</a>
+      </article>
+    </div>
+
+    <div class="section-header">
+      <h2>二、進階自創工具（2 項以上）</h2>
+      <span>針對 L2 學習痛點自主開發</span>
+    </div>
+
+    <div class="grid">
+      <article class="card">
+        <div>
+          <div class="card-top"><span class="num">CUSTOM A</span><span class="pill">Streamlit Cloud</span></div>
+          <h3>自創華語教學輔助工具 A</h3>
+          <p>針對 L2 學習者真實痛點設計之備課輔助工具（待填入工具說明）。</p>
+        </div>
+        <a class="btn" href="#" target="_blank" rel="noopener noreferrer">開啟工具</a>
+      </article>
+
+      <article class="card">
+        <div>
+          <div class="card-top"><span class="num">CUSTOM B</span><span class="pill">Streamlit Cloud</span></div>
+          <h3>自創華語教學輔助工具 B</h3>
+          <p>針對 L2 學習者真實痛點設計之備課輔助工具（待填入工具說明）。</p>
+        </div>
+        <a class="btn" href="#" target="_blank" rel="noopener noreferrer">開啟工具</a>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    華語教學備課系統整合首頁｜匿名展示版本，不含個人識別資訊。
+  </footer>
+</body>
+</html>
